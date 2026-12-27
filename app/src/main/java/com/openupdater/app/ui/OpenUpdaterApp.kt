@@ -501,7 +501,7 @@ private fun GitHubTokenCreateSection(compact: Boolean = false) {
 
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text(
-                text = "Classic PAT (quick shortcut)",
+                text = "Classic PAT (easy one-click setup)",
                 style = MaterialTheme.typography.titleSmall,
                 fontWeight = FontWeight.SemiBold,
             )

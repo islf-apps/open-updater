@@ -1,7 +1,8 @@
 # Open Updater
 
-**Current version:** v1.3.0  
-**Download latest APK:** [open-updater-1.3.0.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk) · [Latest release page](https://github.com/islf-apps/open-updater/releases/latest)
+**Current version:** v1.3.1  
+**Download latest APK:** [open-updater-1.3.1.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.1/open-updater-1.3.1.apk) · [Latest release page](https://github.com/islf-apps/open-updater/releases/latest)  
+**Previous:** [v1.3.0](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk)
 
 An Android app that scans GitHub releases for APK assets, compares them against the apps installed on your phone, and lets you update everything in one tap.
 
@@ -17,13 +18,13 @@ An Android app that scans GitHub releases for APK assets, compares them against 
 - **Safe downloads:** Never forwards your GitHub token to external redirect hosts when downloading release assets.
 
 ## First-Time Setup
-1. Download and install [open-updater-1.3.0.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk) on your Android phone.
+1. Download and install [open-updater-1.3.1.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.1/open-updater-1.3.1.apk) on your Android phone.
 2. Open **Open Updater**. Optionally tap **Open Play Protect**, then the gear icon, and turn off **Scan apps with Play Protect** if Play Protect prompts or blocks sideloaded GitHub APKs. You can skip this step.
 3. Add one or more GitHub owners (for example `octocat, my-org`) and/or individual repositories.
 4. Optional: create a GitHub **Fine-Grained Personal Access Token** with the in-app **Create Fine-grained PAT** button, or at GitHub -> Settings -> Developer settings -> Personal access tokens -> Fine-grained tokens:
    - **Repository access:** All repositories (or select your Android repos)
    - **Permissions:** `Contents: Read-only` and `Metadata: Read-only`
-   - *(Alternatively, tap **Create Classic PAT** for a classic token with `repo` scope. That shortcut is quicker, but it grants broader access than Open Updater needs.)*
+   - *(Alternatively, tap **Create Classic PAT** for a classic token with `repo` scope. It is an easy one-click setup, though it grants broader access than Open Updater needs.)*
 5. If you entered a token, tap **Test Connection**, then choose your detected username or organizations. Tap **Save & Scan**, or **Continue without token** for public repositories only.
 6. When prompted, allow **Install unknown apps** for Open Updater.
 
