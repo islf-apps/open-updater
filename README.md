@@ -1,7 +1,7 @@
 # Open Updater
 
 **Current version:** v1.3.0  
-**Download:** [open-updater-1.3.0.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk)
+**Download latest APK:** [open-updater-1.3.0.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk) · [Latest release page](https://github.com/islf-apps/open-updater/releases/latest)
 
 An Android app that scans GitHub releases for APK assets, compares them against the apps installed on your phone, and lets you update everything in one tap.
 
@@ -17,7 +17,7 @@ An Android app that scans GitHub releases for APK assets, compares them against 
 - **Safe downloads:** Never forwards your GitHub token to external redirect hosts when downloading release assets.
 
 ## First-Time Setup
-1. Install `open-updater-1.3.0.apk` on your Android phone.
+1. Download and install [open-updater-1.3.0.apk](https://github.com/islf-apps/open-updater/releases/download/v1.3.0/open-updater-1.3.0.apk) on your Android phone.
 2. Open **Open Updater**. Optionally tap **Open Play Protect**, then the gear icon, and turn off **Scan apps with Play Protect** if Play Protect prompts or blocks sideloaded GitHub APKs. You can skip this step.
 3. Add one or more GitHub owners (for example `octocat, my-org`) and/or individual repositories.
 4. Optional: create a GitHub **Fine-Grained Personal Access Token** with the in-app **Create Fine-grained PAT** button, or at GitHub -> Settings -> Developer settings -> Personal access tokens -> Fine-grained tokens:
